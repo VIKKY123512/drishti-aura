@@ -1,0 +1,100 @@
+{
+  "brand": "Naa Bangaram Meedha Drishti Povali !!",
+  "tagline": "Sacred Heritage, Modern Serenity",
+  "nav": {
+    "home": "Home",
+    "start": "Start Ritual",
+    "preferences": "Language & Voice",
+    "history": "My History",
+    "dashboard": "Dashboard",
+    "admin": "Admin",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Sign In",
+    "register": "Create Account",
+    "logout": "Sign Out"
+  },
+  "hero": {
+    "badge": "Cultural & Spiritual Digital Experience",
+    "title": "A Serene Digital Drishti Ritual for Peace & Renewal",
+    "subtitle": "Experience a mindful, animated Drishti (Nazar) ceremony in 14 languages with natural voice narration, calming visuals, and a personalized keepsake MP4 video to share with loved ones.",
+    "ctaPrimary": "Begin Digital Drishti",
+    "ctaSecondary": "Preview Voice & Languages",
+    "disclaimer": "Naa Bangaram Meedha Drishti Povali !! is a cultural, spiritual, and entertainment experience designed for mindfulness and tradition. It does not scientifically detect, diagnose, or guarantee removal of supernatural effects."
+  },
+  "start": {
+    "title": "Personalize Your Digital Drishti",
+    "subtitle": "Customize your name, language, voice, and visual theme before beginning your guided ceremony.",
+    "nameLabel": "First Name or Nickname",
+    "namePlaceholder": "e.g., Ananya, Aarav, or Family",
+    "languageLabel": "Preferred Language",
+    "voiceLabel": "Narration Voice",
+    "female": "Female Voice",
+    "male": "Male Voice",
+    "durationLabel": "Ritual Duration",
+    "themeLabel": "Visual Theme",
+    "dedicationLabel": "Optional Dedication or Blessing",
+    "dedicationPlaceholder": "May peace, warmth, and harmony surround our home.",
+    "photoLabel": "Optional Decorative Frame Photo",
+    "photoConsent": "I understand this photo is strictly decorative, is never analyzed or used for AI training, and is automatically deleted after 24 hours.",
+    "beginButton": "Enter the Ritual",
+    "guestNote": "No account required — you can begin right away as a guest."
+  },
+  "ritual": {
+    "pause": "Pause",
+    "resume": "Resume",
+    "mute": "Mute Audio",
+    "unmute": "Unmute Audio",
+    "restart": "Restart",
+    "leave": "Leave Ritual",
+    "captions": "Captions",
+    "stepLabel": "Ceremony Stage",
+    "narrationSteps": [
+      "Welcome, {{name}}. Naa {{name}} bangaram meedha andhari drishti povali! Take a slow, gentle breath and let the golden light settle around you.",
+      "Naa {{name}} bangaram meedha andhari drishti povali. As the protective mandala turns, release the weight of the day and welcome quiet clarity.",
+      "By the warm glow of traditional lamps, Naa {{name}} bangaram meedha andhari drishti povali — may warmth, steadiness, and harmony fill your space.",
+      "Let every circle of light remind you of heritage, gratitude, and love — Naa {{name}} bangaram meedha andhari drishti povali.",
+      "Naa {{name}} bangaram meedha andhari drishti povali! Your digital Drishti experience is complete, {{name}}. Carry this calm forward."
+    ]
+  },
+  "result": {
+    "title": "Your Digital Drishti Experience Is Complete",
+    "greeting": "Warm blessings and serenity to you, {{name}}.",
+    "completionNote": "This ceremonial keepsake celebrates cultural tradition and mindful reflection.",
+    "generateVideo": "Generate Personalized MP4 Video",
+    "shareResult": "Share Experience",
+    "startAnother": "Start Another Ritual",
+    "language": "Language",
+    "theme": "Ritual Theme",
+    "completedAt": "Completed At"
+  },
+  "video": {
+    "title": "Your Personalized Drishti Video",
+    "aspectRatio": "Video Format",
+    "music": "Ambient Music",
+    "captions": "Synchronized Captions",
+    "regenerate": "Regenerate Video",
+    "download": "Download MP4",
+    "copyLink": "Copy Share Link",
+    "shareNative": "Share Now",
+    "rendering": "Rendering your personalized MP4 video...",
+    "ready": "Your MP4 video is ready to preview, download, and share.",
+    "failed": "Video rendering encountered an issue. Your ritual session is safely preserved — you can retry below.",
+    "retry": "Retry Video Render",
+    "captionIntro": "Naa Bangaram Meedha Drishti Povali !!",
+    "captionBlessing": "Naa {{name}} bangaram meedha andhari drishti povali!",
+    "captionComplete": "Your digital Drishti experience is complete"
+  },
+  "share": {
+    "title": "Shared Naa Bangaram Meedha Drishti Povali !! Keepsake",
+    "cta": "Experience Your Own Digital Drishti",
+    "publicToggle": "Public Share Access",
+    "revoke": "Revoke Link",
+    "expired": "This shared link has expired or been revoked by its creator.",
+    "report": "Report Content"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "culturalNotice": "Cultural, spiritual & entertainment experience only. No scientific or diagnostic claims."
+  }
+}

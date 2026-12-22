@@ -1,0 +1,100 @@
+{
+  "brand": "Naa Bangaram Meedha Drishti Povali !!",
+  "tagline": "ಪವಿತ್ರ ಪರಂಪರೆ, ಆಧುನಿಕ ಶಾಂತಿ",
+  "nav": {
+    "home": "ಮುಖಪುಟ",
+    "start": "ದೃಷ್ಟಿ ಪ್ರಾರಂಭಿಸಿ",
+    "preferences": "ಭಾಷೆ ಮತ್ತು ಧ್ವನಿ",
+    "history": "ಇತಿಹಾಸ",
+    "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "admin": "ಅಡ್ಮಿನ್",
+    "about": "ನಮ್ಮ ಬಗ್ಗೆ",
+    "contact": "ಸಂಪರ್ಕಿಸಿ",
+    "login": "ಲಾಗಿನ್",
+    "register": "ಖಾತೆ ತೆರೆಯಿರಿ",
+    "logout": "ಲಾಗೌಟ್"
+  },
+  "hero": {
+    "badge": "Cultural & Spiritual Digital Experience",
+    "title": "ಶಾಂತಿ ಮತ್ತು ಶುಭಕ್ಕಾಗಿ ಡಿಜಿಟಲ್ ದೃಷ್ಟಿ ಅನುಭವ",
+    "subtitle": "ಸಹಜ ಕನ್ನಡ ಧ್ವನಿ ಮತ್ತು ದೀಪದ ಬೆಳಕಿನೊಂದಿಗೆ ಡಿಜಿಟಲ್ ದೃಷ್ಟಿ ಅನುಭವಿಸಿ, ವೈಯಕ್ತಿಕ MP4 ವೀಡಿಯೊವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.",
+    "ctaPrimary": "ಡಿಜಿಟಲ್ ದೃಷ್ಟಿ ಪ್ರಾರಂಭಿಸಿ",
+    "ctaSecondary": "Preview Voice & Languages",
+    "disclaimer": "Naa Bangaram Meedha Drishti Povali !! is a cultural, spiritual, and entertainment experience designed for mindfulness and tradition. It does not scientifically detect, diagnose, or guarantee removal of supernatural effects."
+  },
+  "start": {
+    "title": "Personalize Your Digital Drishti",
+    "subtitle": "Customize your name, language, voice, and visual theme before beginning your guided ceremony.",
+    "nameLabel": "First Name or Nickname",
+    "namePlaceholder": "e.g., Ananya, Aarav, or Family",
+    "languageLabel": "Preferred Language",
+    "voiceLabel": "Narration Voice",
+    "female": "Female Voice",
+    "male": "Male Voice",
+    "durationLabel": "Ritual Duration",
+    "themeLabel": "Visual Theme",
+    "dedicationLabel": "Optional Dedication or Blessing",
+    "dedicationPlaceholder": "May peace, warmth, and harmony surround our home.",
+    "photoLabel": "Optional Decorative Frame Photo",
+    "photoConsent": "I understand this photo is strictly decorative, is never analyzed or used for AI training, and is automatically deleted after 24 hours.",
+    "beginButton": "Enter the Ritual",
+    "guestNote": "No account required — you can begin right away as a guest."
+  },
+  "ritual": {
+    "pause": "Pause",
+    "resume": "Resume",
+    "mute": "Mute Audio",
+    "unmute": "Unmute Audio",
+    "restart": "Restart",
+    "leave": "Leave Ritual",
+    "captions": "Captions",
+    "stepLabel": "Ceremony Stage",
+    "narrationSteps": [
+      "ಸ್ವಾಗತ {{name}}. ನಾ {{name}} ಬಂಗಾರಂ ಮೀದ ಅಂದರಿ ದೃಷ್ಟಿ ಪೋವಾಲಿ! ನಿಧಾನವಾಗಿ ಉಸಿರಾಡಿ, ಸುವರ್ಣ ಬೆಳಕನ್ನು ಅನುಭವಿಸಿ.",
+      "ನಾ {{name}} ಬಂಗಾರಂ ಮೀದ ಅಂದರಿ ದೃಷ್ಟಿ ಪೋವಾಲಿ. ಮಂಡಲ ತಿರುಗುತ್ತಿದ್ದಂತೆ ಮನಸ್ಸಿಗೆ ಶಾಂತಿ ಮತ್ತು ಸ್ಪಷ್ಟತೆ ದೊರೆಯಲಿ.",
+      "ಸಾಂಪ್ರದಾಯಿಕ ದೀಪದ ಬೆಳಕಿನಲ್ಲಿ ನಾ {{name}} ಬಂಗಾರಂ ಮೀದ ಅಂದರಿ ದೃಷ್ಟಿ ಪೋವಾಲಿ — ನಿಮ್ಮ ಬದುಕಿನಲ್ಲಿ ಸಂತೋಷ ಮತ್ತು ಸಾಮರಸ್ಯ ತುಂಬಲಿ.",
+      "ಪ್ರತಿ ಬೆಳಕಿನ ವಲಯವು ನಮ್ಮ ಸಂಸ್ಕೃತಿ ಮತ್ತು ಪ್ರೀತಿಯ ಸಂಕೇತವಾಗಿದೆ — ನಾ {{name}} ಬಂಗಾರಂ ಮೀದ ಅಂದರಿ ದೃಷ್ಟಿ ಪೋವಾಲಿ.",
+      "ನಾ {{name}} ಬಂಗಾರಂ ಮೀದ ಅಂದರಿ ದೃಷ್ಟಿ ಪೋವಾಲಿ! {{name}}, ನಿಮ್ಮ ಡಿಜಿಟಲ್ ದೃಷ್ಟಿ ಅನುಭವ ಪೂರ್ಣಗೊಂಡಿದೆ."
+    ]
+  },
+  "result": {
+    "title": "ನಿಮ್ಮ ಡಿಜಿಟಲ್ ದೃಷ್ಟಿ ಅನುಭವ ಪೂರ್ಣಗೊಂಡಿದೆ",
+    "greeting": "Warm blessings and serenity to you, {{name}}.",
+    "completionNote": "This ceremonial keepsake celebrates cultural tradition and mindful reflection.",
+    "generateVideo": "Generate Personalized MP4 Video",
+    "shareResult": "Share Experience",
+    "startAnother": "Start Another Ritual",
+    "language": "Language",
+    "theme": "Ritual Theme",
+    "completedAt": "Completed At"
+  },
+  "video": {
+    "title": "Your Personalized Drishti Video",
+    "aspectRatio": "Video Format",
+    "music": "Ambient Music",
+    "captions": "Synchronized Captions",
+    "regenerate": "Regenerate Video",
+    "download": "Download MP4",
+    "copyLink": "Copy Share Link",
+    "shareNative": "Share Now",
+    "rendering": "Rendering your personalized MP4 video...",
+    "ready": "Your MP4 video is ready to preview, download, and share.",
+    "failed": "Video rendering encountered an issue. Your ritual session is safely preserved — you can retry below.",
+    "retry": "Retry Video Render",
+    "captionIntro": "Naa Bangaram Meedha Drishti Povali !!",
+    "captionBlessing": "Naa {{name}} bangaram meedha andhari drishti povali!",
+    "captionComplete": "ನಿಮ್ಮ ಡಿಜಿಟಲ್ ದೃಷ್ಟಿ ಅನುಭವ ಪೂರ್ಣಗೊಂಡಿದೆ"
+  },
+  "share": {
+    "title": "Shared Naa Bangaram Meedha Drishti Povali !! Keepsake",
+    "cta": "Experience Your Own Digital Drishti",
+    "publicToggle": "Public Share Access",
+    "revoke": "Revoke Link",
+    "expired": "This shared link has expired or been revoked by its creator.",
+    "report": "Report Content"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "culturalNotice": "Cultural, spiritual & entertainment experience only. No scientific or diagnostic claims."
+  }
+}

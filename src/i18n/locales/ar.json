@@ -1,0 +1,100 @@
+{
+  "brand": "Naa Bangaram Meedha Drishti Povali !!",
+  "tagline": "تراث أصيل، سكينة عصرية",
+  "nav": {
+    "home": "الرئيسية",
+    "start": "ابدأ التجربة",
+    "preferences": "اللغة والصوت",
+    "history": "سجلي",
+    "dashboard": "لوحة التحكم",
+    "admin": "الإدارة",
+    "about": "من نحن",
+    "contact": "اتصل بنا",
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "logout": "تسجيل الخروج"
+  },
+  "hero": {
+    "badge": "Cultural & Spiritual Digital Experience",
+    "title": "تجربة رقمية ثقافية هادئة للسكينة والتأمل",
+    "subtitle": "استمتع بتجربة ثقافية تفاعلية بأربع عشرة لغة مع سرد صوتي طبيعي ورسوم مضيئة وفيديو MP4 مخصص للمشاركة مع أحبائك.",
+    "ctaPrimary": "ابدأ التجربة الرقمية",
+    "ctaSecondary": "Preview Voice & Languages",
+    "disclaimer": "Naa Bangaram Meedha Drishti Povali !! is a cultural, spiritual, and entertainment experience designed for mindfulness and tradition. It does not scientifically detect, diagnose, or guarantee removal of supernatural effects."
+  },
+  "start": {
+    "title": "Personalize Your Digital Drishti",
+    "subtitle": "Customize your name, language, voice, and visual theme before beginning your guided ceremony.",
+    "nameLabel": "First Name or Nickname",
+    "namePlaceholder": "e.g., Ananya, Aarav, or Family",
+    "languageLabel": "Preferred Language",
+    "voiceLabel": "Narration Voice",
+    "female": "Female Voice",
+    "male": "Male Voice",
+    "durationLabel": "Ritual Duration",
+    "themeLabel": "Visual Theme",
+    "dedicationLabel": "Optional Dedication or Blessing",
+    "dedicationPlaceholder": "May peace, warmth, and harmony surround our home.",
+    "photoLabel": "Optional Decorative Frame Photo",
+    "photoConsent": "I understand this photo is strictly decorative, is never analyzed or used for AI training, and is automatically deleted after 24 hours.",
+    "beginButton": "Enter the Ritual",
+    "guestNote": "No account required — you can begin right away as a guest."
+  },
+  "ritual": {
+    "pause": "Pause",
+    "resume": "Resume",
+    "mute": "Mute Audio",
+    "unmute": "Unmute Audio",
+    "restart": "Restart",
+    "leave": "Leave Ritual",
+    "captions": "Captions",
+    "stepLabel": "Ceremony Stage",
+    "narrationSteps": [
+      "مرحباً {{name}}. نا {{name}} بانجارام ميدها أندهاري دريشتي بوفالي! خذ نفساً هادئاً ودع النور الذهبي يحيط بك.",
+      "نا {{name}} بانجارام ميدها أندهاري دريشتي بوفالي. مع دوران الزخرفة المضيئة، تخلَّ عن تعب اليوم واستقبل الصفاء.",
+      "بإشراقة المصابيح التقليدية، نا {{name}} بانجارام ميدها أندهاري دريشتي بوفالي — نسأل لك السكينة والمودة والطمأنينة.",
+      "كل دائرة نور تذكّرنا بالأصالة والمحبة — نا {{name}} بانجارام ميدها أندهاري دريشتي بوفالي.",
+      "نا {{name}} بانجارام ميدها أندهاري دريشتي بوفالي! اكتملت تجربتك الرقمية بنجاح يا {{name}}."
+    ]
+  },
+  "result": {
+    "title": "اكتملت تجربتك الرقمية بنجاح",
+    "greeting": "Warm blessings and serenity to you, {{name}}.",
+    "completionNote": "This ceremonial keepsake celebrates cultural tradition and mindful reflection.",
+    "generateVideo": "Generate Personalized MP4 Video",
+    "shareResult": "Share Experience",
+    "startAnother": "Start Another Ritual",
+    "language": "Language",
+    "theme": "Ritual Theme",
+    "completedAt": "Completed At"
+  },
+  "video": {
+    "title": "Your Personalized Drishti Video",
+    "aspectRatio": "Video Format",
+    "music": "Ambient Music",
+    "captions": "Synchronized Captions",
+    "regenerate": "Regenerate Video",
+    "download": "Download MP4",
+    "copyLink": "Copy Share Link",
+    "shareNative": "Share Now",
+    "rendering": "Rendering your personalized MP4 video...",
+    "ready": "Your MP4 video is ready to preview, download, and share.",
+    "failed": "Video rendering encountered an issue. Your ritual session is safely preserved — you can retry below.",
+    "retry": "Retry Video Render",
+    "captionIntro": "Naa Bangaram Meedha Drishti Povali !!",
+    "captionBlessing": "Naa {{name}} bangaram meedha andhari drishti povali!",
+    "captionComplete": "اكتملت تجربتك الرقمية بنجاح"
+  },
+  "share": {
+    "title": "Shared Naa Bangaram Meedha Drishti Povali !! Keepsake",
+    "cta": "Experience Your Own Digital Drishti",
+    "publicToggle": "Public Share Access",
+    "revoke": "Revoke Link",
+    "expired": "This shared link has expired or been revoked by its creator.",
+    "report": "Report Content"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "culturalNotice": "Cultural, spiritual & entertainment experience only. No scientific or diagnostic claims."
+  }
+}
